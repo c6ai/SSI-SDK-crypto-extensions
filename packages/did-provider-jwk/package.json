@@ -14,7 +14,7 @@
     "@sphereon/ssi-sdk-ext.did-utils": "workspace:*",
     "@sphereon/ssi-sdk-ext.key-utils": "workspace:*",
     "@sphereon/ssi-types": "0.25.0",
-    "@stablelib/ed25519": "^1.0.3",
+    "@stablelib/ed25519": "^2.1.0",
     "@veramo/core": "4.2.0",
     "@veramo/did-manager": "4.2.0",
     "base64url": "^3.0.1",
